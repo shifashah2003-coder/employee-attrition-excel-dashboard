@@ -19,19 +19,50 @@ Created dynamic Pivot Tables and Pivot Charts to analyze attrition by department
 
 Designed an interactive dashboard with slicers for Job Role and other filters
 
-Built visual insights for:
 
-Attrition by Department
+📊 Detailed Chart Explanation:
 
-Attrition by Salary Range
+1️⃣ Attrition by Department
 
-Attrition by Job Role
+This chart shows the number of employees who left from each department (HR, R&D, and Sales). 
+It helps identify which department has the highest turnover and needs immediate HR attention.
 
-Attrition by Gender
+2️⃣ Attrition by Salary Slab
 
-Training count and Environment Satisfaction
+This visual groups employees into different salary ranges and shows how many employees left from each range. 
+It highlights how lower salary brackets experience higher attrition, helping HR plan better compensation strategies.
 
-Salary Hike vs Employee Count
+3️⃣ Attrition by Job Role
+
+This chart displays employee exits by job roles such as Sales Executive, Research Scientist, Manager, etc. 
+It helps identify roles with high workload or dissatisfaction leading to more resignations.
+
+4️⃣ Attrition by Gender
+
+This chart compares male and female attrition, helping HR understand whether turnover is evenly distributed or more common in a specific gender group.
+
+5️⃣ Age Group vs Income
+
+This visual shows how employee income varies across different age groups. 
+It helps analyze whether certain age ranges are underpaid and more likely to leave the company.
+
+6️⃣ Salary Hike vs Employee Count
+
+This chart shows how salary hike percentages relate to employee count, helping identify if higher increments are being given to the right group of employees.
+
+7️⃣ Training Count by Job Role
+
+This chart displays how many training sessions employees received based on their job roles. 
+It helps analyze whether more training leads to better retention.
+
+8️⃣ Environment Satisfaction by Department
+
+This visual shows satisfaction levels across departments.
+Lower satisfaction levels usually indicate higher attrition risk, helping HR focus on workplace improvements.
+
+9️⃣ Slicers (Job Role Filter)
+
+The slicers allow users to filter the entire dashboard by job role, making it easy to analyze attrition patterns for a specific position.
 
 ⭐Key Insights
 
