@@ -6,7 +6,7 @@ This project analyzes employee attrition using an interactive Excel dashboard to
 The goal is to help HR teams identify key factors behind employee exits and improve retention strategies.
 
 <img width="1872" height="663" alt="image" src="https://github.com/user-attachments/assets/4951b686-d1fb-4775-8960-927fbf7e5b89" />
-![Uploading image.png…
+
 
 
 
